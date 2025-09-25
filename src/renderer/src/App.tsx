@@ -188,7 +188,7 @@ const App: React.FC = () => {
               disabled={!inputValue.trim() || isLoading || !isModelReady}
               className="send-button"
             >
-              Send
+              ↑
             </button>
           </div>
 
