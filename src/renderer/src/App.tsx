@@ -129,7 +129,7 @@ const App: React.FC = () => {
   return (
     <div className="app">
       <div className="header">
-        <h1>Local Chatbot - DEV TEST</h1>
+        <h1>Local Chatbot</h1>
         <div className="status">
           <div className={`status-indicator ${isModelReady ? 'ready' : 'loading'}`}></div>
           <span>{isModelReady ? 'Model Ready' : 'Loading Model...'}</span>
