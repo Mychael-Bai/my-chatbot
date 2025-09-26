@@ -126,6 +126,22 @@ const App: React.FC = () => {
     }
   }
 
+  const handleInputChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+    setInputValue(e.target.value)
+    
+    // Auto-resize textarea
+    const textarea = e.target
+    textarea.style.height = 'auto'
+    textarea.style.height = `${textarea.scrollHeight}px`
+  }
+
+  // Reset textarea height when input is cleared
+  useEffect(() => {
+    if (inputValue === '' && inputRef.current) {
+      inputRef.current.style.height = '50px'
+    }
+  }, [inputValue])
+
   return (
     <div className="app">
       <div className="header">
@@ -176,7 +192,7 @@ const App: React.FC = () => {
             <textarea
               ref={inputRef}
               value={inputValue}
-              onChange={(e) => setInputValue(e.target.value)}
+              onChange={handleInputChange}
               onKeyPress={handleKeyPress}
               placeholder={isModelReady ? "Type your message..." : "Waiting for model to load..."}
               className="message-input"
