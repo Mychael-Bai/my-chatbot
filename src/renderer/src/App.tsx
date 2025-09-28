@@ -173,14 +173,8 @@ const App: React.FC = () => {
           ))}
           
           {isLoading && (
-            <div className="message assistant">
-              <div className="message-content">
-                <div className="typing-indicator">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-              </div>
+            <div className="generating-indicator">
+              Generating ...
             </div>
           )}
           
