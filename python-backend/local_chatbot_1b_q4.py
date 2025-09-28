@@ -177,13 +177,11 @@ def chat_mode():
         conversation_history.append({"role": "assistant", "content": assistant_response})
 
 def server_mode():
-    model_path = "d:/my_models/gemma-3-1b-it-UD-Q4_K_XL.gguf"
+    model_path = "d:/my_models/gemma-3-4b-it-UD-Q4_K_XL.gguf"
     cmd = [
         sys.executable,
         "-m", "llama_cpp.server",
         "--model", model_path,
-        "--host", "127.0.0.1",
-        "--port", "8000",
         "--n_ctx", "8192",
         "--n_gpu_layers", "0",
         "--chat_format", "gemma",
