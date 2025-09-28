@@ -15,7 +15,7 @@ class DirectChatbot:
         self.llm = None
         self.conversation_history = []
         self.system_instruction = (
-            "You are a helpful assistant. "
+            "your responses should always in plain English."
             "Don't include parentheses in your responses. "
             "Respond in plain text only, without any markdown formatting, bold, italics, lists, code blocks, or other markup."
         )
