@@ -208,8 +208,10 @@ body,
 .generating-indicator {
   color: var(--text-secondary);
   font-style: italic;
-  padding: 0.5rem 2rem;
+  padding: 0.5rem 0;
+  margin-left: 0;
   font-size: 0.9rem;
+  align-self: flex-start;
 }
 
 .input-container {
