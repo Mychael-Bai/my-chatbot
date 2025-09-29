@@ -17,7 +17,6 @@ class DirectChatbot:
         self.system_instruction = (
             "your responses should always in English, and in plain English."
             "Don't include parentheses in your responses. "
-            "Respond in plain text only, without any markdown formatting, bold, italics, lists, code blocks, or other markup."
         )
         self.load_model()
         
@@ -25,7 +24,7 @@ class DirectChatbot:
         """Load the model and initialize it"""
         try:
             # Update this path to match your model location
-            model_path = "d:/my_models/gemma-3-1b-it-UD-Q4_K_XL.gguf"
+            model_path = "d:/my_models/gemma-3-4b-it-UD-Q4_K_XL.gguf"
             
             print("Loading model...", file=sys.stderr, flush=True)
             
