@@ -198,7 +198,7 @@ const App: React.FC = () => {
               disabled={!inputValue.trim() || isLoading || !isModelReady}
               className="send-button"
             >
-              ↑
+              <div className="arrow-icon"></div>
             </button>
           </div>
 

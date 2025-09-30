@@ -295,3 +295,23 @@ body,
   transform: none;
   background: #ccc;
 }
+
+.arrow-icon {
+  position: relative;
+  width: 3px;
+  height: 17px;
+  background: currentColor;
+  margin: auto;
+}
+
+.arrow-icon::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -4px;
+  width: 0;
+  height: 0;
+  border-left: 5.5px solid transparent;
+  border-right: 5.5px solid transparent;
+  border-bottom: 8px solid currentColor;
+}
